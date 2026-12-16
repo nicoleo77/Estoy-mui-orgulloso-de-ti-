@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laura, estoy orgulloso de ti ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:linear-gradient(145deg,#fff1f4,#fce0e8,#fff7ed);
+ color:#704454;
+ font-family:Georgia,serif;
+ text-align:center;
+ overflow-x:hidden;
+}
+main{max-width:720px;margin:auto;padding:55px 20px}
+.hero{padding:55px 10px 35px}
+.eyebrow{letter-spacing:4px;font-size:12px;color:#b77b91}
+h1{font-size:clamp(35px,8vw,57px);font-weight:normal;margin:20px 0}
+h2{font-weight:normal;color:#a35f7c}
+p{font-size:17px;line-height:1.9}
+.heart{font-size:65px;animation:beat 1.5s infinite}
+@keyframes beat{50%{transform:scale(1.15)}}
+.card{
+ background:#ffffffbd;
+ border:1px solid #efd0db;
+ border-radius:25px;
+ padding:28px 23px;
+ margin:25px 0;
+ box-shadow:0 12px 35px #b77b9118;
+}
+button{
+ background:#b96f8c;color:white;border:0;
+ border-radius:30px;padding:15px 25px;
+ font-size:16px;cursor:pointer;margin:12px;
+}
+button:hover{background:#98516e;transform:translateY(-2px)}
+.hidden{display:none}
+.date{font-size:14px;letter-spacing:3px;color:#bd8297}
+.big{font-size:37px;color:#b96f8c}
+.gold{color:#b48a43}
+.line{width:65px;height:2px;background:#d9a8b8;margin:25px auto}
+footer{padding:40px 10px;color:#a47789}
+.star{position:fixed;pointer-events:none;animation:fall 5s linear infinite;opacity:.5}
+@keyframes fall{from{transform:translateY(-30px)}to{transform:translateY(110vh)}}
+</style>
+</head>
+<body>
+
+<div class="star" style="left:10%;animation-delay:0s">✦</div>
+<div class="star" style="left:80%;animation-delay:2s">✧</div>
+<div class="star" style="left:45%;animation-delay:1s">♡</div>
+
+<main>
+<section class="hero">
+ <div class="eyebrow">UNA PEQUEÑA SORPRESA PARA ALGUIEN ESPECIAL</div>
+ <div class="heart">🌷</div>
+ <h1>Laura, esto es para ti</h1>
+ <p>Porque hay esfuerzos que merecen ser celebrados,<br>
+ y personas que merecen saber lo orgullosos que estamos de ellas.</p>
+ <button onclick="reveal('inicio')">Tengo algo que decirte ♡</button>
+</section>
+
+<section id="inicio" class="hidden card">
+ <div class="date">PRIMER TRIMESTRE · 2026</div>
+ <h2>¡ENHORABUENA, AMOR!</h2>
+ <div class="big">✨</div>
+ <p>
+ ¿Te das cuenta de todo lo que has conseguido?
+ Has trabajado, has estudiado, has dedicado horas
+ y has seguido adelante incluso cuando las cosas
+ se hacían difíciles.
+ </p>
+ <p>
+ Quiero que sepas que estoy muchísimo más orgulloso
+ de ti de lo que imaginas.
+ </p>
+ <button onclick="reveal('carta')">Quiero contarte algo más 💌</button>
+</section>
+
+<section id="carta" class="hidden card">
+ <div class="date">UNAS PALABRAS PARA TI</div>
+ <h2>Mi querida Laura ❤️</h2>
+ <div class="line"></div>
+ <p>
+ Amor, quiero felicitarte por este primer trimestre
+ tan increíble que has hecho.
+ </p>
+ <p>
+ Sé todo el esfuerzo que hay detrás de cada nota,
+ de cada tarde de estudio y de cada momento
+ en el que has tenido que sacar fuerzas para continuar.
+ </p>
+ <p>
+ Pero quiero que entiendas una cosa:
+ no estoy orgulloso de ti solamente por tus notas.
+ Estoy orgulloso de tu dedicación, de tus ganas
+ de mejorar y de que no te rindas.
+ </p>
+ <p>
+ Espero que tú también puedas mirar atrás y sentirte
+ orgullosa de todo lo que has conseguido.
+ Porque te lo mereces muchísimo.
+ </p>
+ <div class="line"></div>
+ <button onclick="reveal('dia')">Hay algo especial sobre hoy... 🌸</button>
+</section>
+
+<section id="dia" class="hidden card">
+ <div class="date">17 DE DICIEMBRE DE 2026</div>
+ <div class="big">🎀</div>
+ <h2>¡POR FIN ACABAS LOS EXÁMENES!</h2>
+ <p>
+ Amor, por fin estás llegando al final de todos
+ estos exámenes. ¡Qué ganas de que puedas descansar!
+ </p>
+ <p>
+ Sé que en gallego tienes ese 5 y que has decidido
+ leer un libro para intentar subir al 6.
+ Y eso dice muchísimo de ti: no conformarte,
+ querer mejorar y dar un poquito más de ti.
+ </p>
+ <p>
+ Mañana tienes esa oportunidad y deseo de corazón
+ que te salga genial. ¡Mucha suerte!
+ </p>
+ <div class="line"></div>
+ <h2 class="gold">Y sobre inglés...</h2>
+ <p>
+ Sé que tienes miedo de que la nota no sea la que
+ esperas, pero quiero que confíes en todo el esfuerzo
+ y la dedicación que has puesto.
+ </p>
+ <p>
+ Yo creo en ti y sé que tienes capacidad para conseguir
+ aprobar inglés. Pase lo que pase con esa nota,
+ no dejes de valorar todo lo que has trabajado.
+ </p>
+ <p><strong>¡Muchísimo ánimo, Amor! Estoy contigo. ❤️</strong></p>
+ <button onclick="reveal('recreos')">Y ahora una cosa mía... 💗</button>
+</section>
+
+<section id="recreos" class="hidden card">
+ <div class="big">🌷</div>
+ <h2>Una última cosita...</h2>
+ <p>
+ Ahora que llegan estos días, espero que puedas
+ descansar, disfrutar y sentirte orgullosa de ti.
+ </p>
+ <p>
+ Y recuerda que yo te espero en los recreos,
+ que siempre me encanta verte y compartir
+ esos ratitos contigo.
+ </p>
+ <p>
+ No olvides lo increíble que eres, Laura.
+ ¡Te mereces todo lo bonito que venga!
+ </p>
+ <button onclick="reveal('final')">Descubre la última sorpresa ❤️</button>
+</section>
+
+<section id="final" class="hidden card">
+ <div class="heart">❤️</div>
+ <h2>Estoy muy orgulloso de ti, Amor.</h2>
+ <p>
+ Sigue luchando por lo que quieres,
+ sigue creyendo en ti y nunca dudes
+ de lo mucho que vales.
+ </p>
+ <p>
+ Gracias por ser tú.
+ </p>
+ <div class="line"></div>
+ <h2 class="gold">Te quiero muchísimo, Laura.</h2>
+ <p>Con todo mi cariño. ❤️</p>
+ <div class="big">🌹</div>
+</section>
+
+<footer>
+HECHO CON MUCHO CARIÑO · PARA LAURA ❤️
+</footer>
+</main>
+
+<script>
+function reveal(id){
+ const section=document.getElementById(id);
+ section.classList.remove('hidden');
+ section.scrollIntoView({behavior:'smooth',block:'center'});
+}
+</script>
+</body>
+</html>
+
+
